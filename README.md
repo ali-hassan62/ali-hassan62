@@ -12,7 +12,7 @@ Full-stack software engineer. I build React and Next.js front ends with FastAPI 
 |---|---|---|
 | **TraceForgeAI** | Turns PDF and Word RFPs into reviewed, traceable software requirements. Final-year project, team of two, in progress. | React, TypeScript, FastAPI, PostgreSQL, LLM APIs |
 | **ML Forecast Dashboard** | Trains and compares five models on EUR/USD data, with time-based splits and data-leakage tests. Research only, places no trades. | Python, Streamlit, scikit-learn, XGBoost |
-| **[SwiftShop](https://github.com/ali-hassan62/Ecommerce_app)** | E-commerce app with login, a saved cart, dark mode and an admin panel. | Flutter, Riverpod, Supabase, Hive |
+| **[SwiftShop](https://github.com/ali-hassan62/Ecommerce_app)** | E-commerce app with login, a saved cart, dark mode and an admin panel. Built with Irtaza Iqbal. | Flutter, Riverpod, Supabase, Hive |
 
 SwiftShop's code is public. The other two are not published here yet.
 
